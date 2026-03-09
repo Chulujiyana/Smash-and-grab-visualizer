@@ -1,0 +1,8 @@
+id,location,lat,lng,incidents,month,time_of_day,vehicle_type
+1,Cape Town CBD,-33.9249,18.4241,42,Jan,Morning,Sedan
+2,Cape Town CBD,-33.9249,18.4241,38,Feb,Evening,SUV
+3,Woodstock,-33.9278,18.4456,28,Jan,Night,SUV
+4,Claremont,-33.9806,18.4650,12,Jan,Afternoon,Hatchback
+5,Bellville,-33.8972,18.6290,35,Jan,Morning,SUV
+6,Observatory,-33.9340,18.4617,18,Jan,Night,Sedan
+7,Woodstock,-33.9278,18.4456,31,Feb,Evening,SUV

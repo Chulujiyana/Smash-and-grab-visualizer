@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "location": "Cape Town CBD",
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "incidents": 42
+  },
+  {
+    "id": 2,
+    "location": "Woodstock",
+    "lat": -33.9278,
+    "lng": 18.4456,
+    "incidents": 28
+  },
+  {
+    "id": 3,
+    "location": "Claremont",
+    "lat": -33.9806,
+    "lng": 18.4650,
+    "incidents": 12
+  }
+]
